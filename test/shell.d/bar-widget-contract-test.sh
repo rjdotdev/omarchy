@@ -1,7 +1,4 @@
 #!/bin/bash
-# omarchy:exclusive
-# Its popup holds the compositor's one focus grab, which a window opened by
-# another test clears.
 
 set -euo pipefail
 
